@@ -1,1 +1,2 @@
 # Bishwash
+project is about leo messis biography . I have included everything about leo messi i.e his childhood, his achievements , his performances across 5 worldcups and the main point why he is considered one of the greatest player in the history of football. i have used biography paragraphs from wikipedia. com and images from google. <img width="432" height="503" alt="Capture" src="https://github.com/user-attachments/assets/e2df1de8-6e4e-40b8-8b1e-1bfdf86de52d" />
